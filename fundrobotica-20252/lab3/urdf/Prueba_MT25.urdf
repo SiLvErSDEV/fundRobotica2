@@ -1,0 +1,539 @@
+<?xml version="1.0" ?>
+<robot name="Prueba_MT25">
+
+<material name="silver">
+  <color rgba="0.700 0.700 0.700 1.000"/>
+</material>
+
+<link name="base_link">
+  <inertial>
+    <origin xyz="0.005925241890873103 -0.008821286224050304 0.04094480382705878" rpy="0 0 0"/>
+    <mass value="0.11627761859724525"/>
+    <inertia ixx="0.00019804049775351567" iyy="0.00020917368637013274" izz="0.0003392704493067319" ixy="-1.807545932503436e-06" iyz="7.37186250357222e-07" ixz="1.2927548387362965e-07"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+    <material/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Link_01">
+  <inertial>
+    <origin xyz="-0.0005650733142358363 0.007599497368813777 0.03162152587518753" rpy="0 0 0"/>
+    <mass value="0.09980066078405835"/>
+    <inertia ixx="0.00011608180879342598" iyy="0.0001368588957485154" izz="8.065009988256883e-05" ixy="2.680792212732067e-06" iyz="-1.0838990073146579e-05" ixz="-1.3416995502021388e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.006921 0.00804 -0.078214" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/Link_01.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+    <material/>
+  </visual>
+  <collision>
+    <origin xyz="-0.006921 0.00804 -0.078214" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/Link_01.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Link_11">
+  <inertial>
+    <origin xyz="0.0022518741692363897 -0.012934131500924729 0.06012875010855176" rpy="0 0 0"/>
+    <mass value="0.0841208864328147"/>
+    <inertia ixx="0.00024466417786888576" iyy="0.0002509756668912463" izz="1.6258386943857428e-05" ixy="2.2396695690256346e-07" iyz="3.9585090915079685e-08" ixz="-3.975232635788754e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.0208 0.009112 -0.14929" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/Link_11.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+    <material/>
+  </visual>
+  <collision>
+    <origin xyz="-0.0208 0.009112 -0.14929" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/Link_11.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Link_21">
+  <inertial>
+    <origin xyz="-0.0001564459791991088 0.009490782156201727 0.04092699163930852" rpy="0 0 0"/>
+    <mass value="0.0525368408894236"/>
+    <inertia ixx="5.7019785094428004e-05" iyy="5.9605074257923496e-05" izz="1.1131221275120069e-05" ixy="4.4337097450736386e-07" iyz="7.20050026626518e-07" ixz="-5.701087552613913e-07"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.02272 0.010062 -0.269274" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/Link_21.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+    <material/>
+  </visual>
+  <collision>
+    <origin xyz="-0.02272 0.010062 -0.269274" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/Link_21.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Link_31">
+  <inertial>
+    <origin xyz="0.0001126735125249606 0.005572159469636244 0.022196429838369836" rpy="0 0 0"/>
+    <mass value="0.02150802566640369"/>
+    <inertia ixx="5.6629483170533845e-06" iyy="7.3621354068735545e-06" izz="4.0348759932179074e-06" ixy="1.0285170964096291e-07" iyz="-4.970736559865144e-07" ixz="3.9318152984173065e-10"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.022758 -0.001268 -0.35902" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/Link_31.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+    <material/>
+  </visual>
+  <collision>
+    <origin xyz="-0.022758 -0.001268 -0.35902" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/Link_31.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Link_41">
+  <inertial>
+    <origin xyz="-0.0008545789521381165 -0.0013079743381183458 0.021828160358013993" rpy="0 0 0"/>
+    <mass value="0.01990834970692569"/>
+    <inertia ixx="1.127560601749426e-05" iyy="1.0431222025239755e-05" izz="2.902976607989899e-06" ixy="-1.7624915799613067e-07" iyz="2.0736776702031073e-06" ixz="3.762048434889707e-07"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.023739 -0.015434 -0.39232" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/Link_41.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+    <material/>
+  </visual>
+  <collision>
+    <origin xyz="-0.023739 -0.015434 -0.39232" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/Link_41.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="griper1">
+  <inertial>
+    <origin xyz="-0.0036337070459818155 -0.008347409015354627 0.047827391429892785" rpy="0 0 0"/>
+    <mass value="0.023904415534228105"/>
+    <inertia ixx="1.8678141924419536e-05" iyy="1.5953682817324358e-05" izz="4.195845698978125e-06" ixy="-4.5609140665255854e-07" iyz="2.1023251608218396e-06" ixz="1.2985068783933707e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.025422 -0.018943 -0.430725" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/griper1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+    <material/>
+  </visual>
+  <collision>
+    <origin xyz="-0.025422 -0.018943 -0.430725" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/griper1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="griper1grip_21">
+  <inertial>
+    <origin xyz="-0.005373909268216511 -0.0008506383800906054 0.01500035140013889" rpy="0 0 0"/>
+    <mass value="0.002611233339426291"/>
+    <inertia ixx="3.290194076397508e-07" iyy="3.9882280343842523e-07" izz="1.0523117456115495e-07" ixy="4.969672120053519e-09" iyz="2.4574714987925564e-08" ixz="1.1312116013725864e-08"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.025672 -0.00204 -0.451557" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/griper1grip_21.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+    <material/>
+  </visual>
+  <collision>
+    <origin xyz="-0.025672 -0.00204 -0.451557" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/griper1grip_21.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="griper1grip_11">
+  <inertial>
+    <origin xyz="-0.00522727933643749 0.000876874993055091 0.015050339313780858" rpy="0 0 0"/>
+    <mass value="0.0026112334210880873"/>
+    <inertia ixx="3.292698637040589e-07" iyy="4.005251853069283e-07" izz="1.032783586183605e-07" ixy="6.5206096386777385e-09" iyz="-9.08439854609738e-09" ixz="8.502791849801544e-09"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.026808 -0.015301 -0.451633" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/griper1grip_11.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+    <material/>
+  </visual>
+  <collision>
+    <origin xyz="-0.026808 -0.015301 -0.451633" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/griper1grip_11.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="griper1pinza_21">
+  <inertial>
+    <origin xyz="0.23373556830518136 0.4190913654835887 0.15984172484763148" rpy="0 0 0"/>
+    <mass value="0.007316800955287238"/>
+    <inertia ixx="2.505874368058077e-06" iyy="2.4501595847475216e-06" izz="3.947128138799461e-07" ixy="1.6657686371650544e-08" iyz="-5.265179043022498e-07" ixz="4.8359316444243844e-08"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.214045 0.422255 -0.333075" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/griper1pinza_21.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+    <material/>
+  </visual>
+  <collision>
+    <origin xyz="0.214045 0.422255 -0.333075" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/griper1pinza_21.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Servo_Link1">
+  <inertial>
+    <origin xyz="0.22667263209194216 0.38080691094401387 0.12454527378338187" rpy="0 0 0"/>
+    <mass value="0.0034820868231544523"/>
+    <inertia ixx="7.144144209021838e-07" iyy="6.828403844638458e-07" izz="1.6817160401429818e-07" ixy="-3.8657088616891106e-08" iyz="1.5023152383006768e-07" ixz="1.3328893472114685e-07"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.201866 0.386365 -0.318137" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/Servo_Link1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+    <material/>
+  </visual>
+  <collision>
+    <origin xyz="0.201866 0.386365 -0.318137" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/Servo_Link1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="griper1pinza_21">
+  <inertial>
+    <origin xyz="-0.004476431694818657 -0.0027706345164112797 0.01168172484763147" rpy="0 0 0"/>
+    <mass value="0.007316800955287238"/>
+    <inertia ixx="2.505874368058077e-06" iyy="2.4501595847475216e-06" izz="3.947128138799461e-07" ixy="1.6657686371650544e-08" iyz="-5.265179043022498e-07" ixz="4.8359316444243844e-08"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.024167 0.000393 -0.481235" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/griper1pinza_21.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+    <material/>
+  </visual>
+  <collision>
+    <origin xyz="-0.024167 0.000393 -0.481235" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/griper1pinza_21.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="griper1pinza_11">
+  <inertial>
+    <origin xyz="0.1974887734828356 0.4347725371137624 0.20351712645346332" rpy="0 0 0"/>
+    <mass value="0.007280360744355333"/>
+    <inertia ixx="2.4654844362646464e-06" iyy="2.3744682016847533e-06" izz="4.4644405569220963e-07" ixy="-3.4117678718015626e-08" iyz="5.983427291900362e-07" ixz="1.4434674046136632e-07"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.175888 0.415644 -0.289851" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/griper1pinza_11.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+    <material/>
+  </visual>
+  <collision>
+    <origin xyz="0.175888 0.415644 -0.289851" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/griper1pinza_11.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="griper1pinza_11">
+  <inertial>
+    <origin xyz="-0.003988226517164389 0.00288753711376237 0.011960126453463338" rpy="0 0 0"/>
+    <mass value="0.007280360744355333"/>
+    <inertia ixx="2.4654844362646464e-06" iyy="2.3744682016847533e-06" izz="4.4644405569220963e-07" ixy="-3.4117678718015626e-08" iyz="5.983427291900362e-07" ixz="1.4434674046136632e-07"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.025589 -0.016241 -0.481408" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/griper1pinza_11.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+    <material/>
+  </visual>
+  <collision>
+    <origin xyz="-0.025589 -0.016241 -0.481408" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="meshes/griper1pinza_11.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<joint name="Revolucion_1" type="revolute">
+  <origin xyz="0.006921 -0.00804 0.078214" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="Link_01"/>
+  <axis xyz="-0.0 0.0 1.0"/>
+  <limit upper="3.141593" lower="0.0" effort="100" velocity="100"/>
+</joint>
+<transmission name="Revolucion_1_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Revolucion_1">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Revolucion_1_actr">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<joint name="Revolucion_3" type="continuous">
+  <origin xyz="0.013879 -0.001072 0.071076" rpy="0 0 0"/>
+  <parent link="Link_01"/>
+  <child link="Link_11"/>
+  <axis xyz="-0.076992 -0.997032 0.0"/>
+</joint>
+<transmission name="Revolucion_3_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Revolucion_3">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Revolucion_3_actr">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<joint name="Revolucion_4" type="continuous">
+  <origin xyz="0.00192 -0.00095 0.119984" rpy="0 0 0"/>
+  <parent link="Link_11"/>
+  <child link="Link_21"/>
+  <axis xyz="-0.076992 -0.997032 0.0"/>
+</joint>
+<transmission name="Revolucion_4_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Revolucion_4">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Revolucion_4_actr">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<joint name="Revolucion_5" type="continuous">
+  <origin xyz="3.8e-05 0.01133 0.089746" rpy="0 0 0"/>
+  <parent link="Link_21"/>
+  <child link="Link_31"/>
+  <axis xyz="-0.007049 0.000544 0.999975"/>
+</joint>
+<transmission name="Revolucion_5_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Revolucion_5">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Revolucion_5_actr">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<joint name="Revolucion_6" type="continuous">
+  <origin xyz="0.000981 0.014166 0.0333" rpy="0 0 0"/>
+  <parent link="Link_31"/>
+  <child link="Link_41"/>
+  <axis xyz="0.085623 0.996328 6.1e-05"/>
+</joint>
+<transmission name="Revolucion_6_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Revolucion_6">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Revolucion_6_actr">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<joint name="Revolucion_8" type="continuous">
+  <origin xyz="0.001683 0.003509 0.038405" rpy="0 0 0"/>
+  <parent link="Link_41"/>
+  <child link="griper1"/>
+  <axis xyz="-0.995386 0.085545 -0.043469"/>
+</joint>
+<transmission name="Revolucion_8_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Revolucion_8">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Revolucion_8_actr">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<joint name="Revolucion_23" type="continuous">
+  <origin xyz="0.001933 -0.013394 0.059237" rpy="0 0 0"/>
+  <parent link="Link_41"/>
+  <child link="griper1grip_21"/>
+  <axis xyz="-0.995386 0.085545 -0.043469"/>
+</joint>
+<transmission name="Revolucion_23_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Revolucion_23">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Revolucion_23_actr">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<joint name="Revolucion_24" type="continuous">
+  <origin xyz="0.003069 -0.000133 0.059313" rpy="0 0 0"/>
+  <parent link="Link_41"/>
+  <child link="griper1grip_11"/>
+  <axis xyz="-0.995386 0.085545 -0.043469"/>
+</joint>
+<transmission name="Revolucion_24_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Revolucion_24">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Revolucion_24_actr">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<joint name="Revolucion_25" type="continuous">
+  <origin xyz="0.226033 0.385972 0.163098" rpy="0 0 0"/>
+  <parent link="Servo_Link1"/>
+  <child link="griper1pinza_21"/>
+  <axis xyz="0.995386 -0.085545 0.043469"/>
+</joint>
+<transmission name="Revolucion_25_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Revolucion_25">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Revolucion_25_actr">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<joint name="Revolucion_26" type="revolute">
+  <origin xyz="-0.225605 -0.401799 -0.074183" rpy="0 0 0"/>
+  <parent link="Link_41"/>
+  <child link="Servo_Link1"/>
+  <axis xyz="0.995386 -0.085545 0.043469"/>
+  <limit upper="1.606576" lower="-0.035779" effort="100" velocity="100"/>
+</joint>
+<transmission name="Revolucion_26_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="Revolucion_26">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="Revolucion_26_actr">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<joint name="griper1_Revolucion 22" type="continuous">
+  <origin xyz="-0.001505 -0.002433 0.029678" rpy="0 0 0"/>
+  <parent link="griper1grip_21"/>
+  <child link="griper1pinza_21"/>
+  <axis xyz="-0.995386 0.085545 -0.043469"/>
+</joint>
+<transmission name="griper1_Revolucion 22_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="griper1_Revolucion 22">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="griper1_Revolucion 22_actr">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<joint name="griper1_Revolucion 1" type="continuous">
+  <origin xyz="0.000167 -0.002702 0.050683" rpy="0 0 0"/>
+  <parent link="griper1"/>
+  <child link="griper1pinza_11"/>
+  <axis xyz="0.995386 -0.085545 0.043469"/>
+</joint>
+<transmission name="griper1_Revolucion 1_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="griper1_Revolucion 1">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="griper1_Revolucion 1_actr">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator> 
+</transmission>
+
+<joint name="griper1_Revolucion 2" type="continuous">
+  <origin xyz="-0.001219 0.00094 0.029775" rpy="0 0 0"/>
+  <parent link="griper1grip_11"/>
+  <child link="griper1pinza_11"/>
+  <axis xyz="-0.995386 0.085545 -0.043469"/>
+</joint>
+<transmission name="griper1_Revolucion 2_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="griper1_Revolucion 2">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="griper1_Revolucion 2_actr">
+    <hardwareInterface>PositionJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+</robot>
